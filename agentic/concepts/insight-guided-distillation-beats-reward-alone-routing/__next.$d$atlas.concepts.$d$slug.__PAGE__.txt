@@ -1,0 +1,29 @@
+1:"$Sreact.fragment"
+2:I[22016,["/autoresearch/_next/static/chunks/0r.gvun96ahh1.js","/autoresearch/_next/static/chunks/0d3shmwh5_nmn.js","/autoresearch/_next/static/chunks/0oydr_fhff.qn.js"],""]
+8:I[97367,["/autoresearch/_next/static/chunks/0r.gvun96ahh1.js","/autoresearch/_next/static/chunks/0d3shmwh5_nmn.js","/autoresearch/_next/static/chunks/0oydr_fhff.qn.js"],"OutletBoundary"]
+9:"$Sreact.suspense"
+3:T41a,Deploying a multi-agent system is a joint decision — which model, which collaboration topology (direct
+answer, chain-of-thought, reflection, a chain of agents, a fully-connected team, or structured debate), how
+many agents, how many rounds, which skills — and sparse task-success reward alone is weak supervision for
+a decision that combinatorial. EvoRouter adds two mechanisms on top of ordinary cost-aware RL. First, a
+periodically-updated "insight expert" distills a recent batch of rollouts into a small, capped set (8
+entries) of reusable conditional rules, built in three steps: compare same-category trajectories by
+success and cost, tighten the conditions under which a rule actually applies, and merge redundant entries.
+Second, a frozen "privileged teacher" — given the insights plus the full execution outcome and verifier
+score, information the router itself never sees at inference — supervises the router's own
+reasoning/planning tokens via on-policy distillation (a reverse-KL loss against the teacher, confined to
+the model's 4:T435, tokens). Across 19 in-domain datasets spanning math, commonsense,
+knowledge, retrieval/QA, and multimodal tasks, the full system reaches 68.69% average accuracy — 7.23
+points above the strongest prior routing baseline — while cutting mean multi-agent-system inference cost
+by roughly half against the costlier of two closely-matched baselines. On two out-of-domain benchmarks
+(code, logical reasoning) it holds a 7.7-12.0 point lead. The ablation is the result that actually
+explains the mechanism: removing the insight-guided distillation and running plain on-policy distillation
+against cost-aware RL alone adds only 1.06-1.31 points — most of distillation's apparent value disappears
+without the insights to distill onto. Adding the insights back raises the same distillation step's
+contribution to 4.80-5.46 points. In other words, the lever is not "distill from a teacher," it's "distill
+from a teacher that has been handed structured, success/cost-compared experience" — distillation is the
+delivery mechanism, insight-mining is where the information comes from.0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"space-y-6","children":[["$","$L2",null,{"href":"/agentic","className":"text-xs text-muted-foreground hover:text-foreground","children":["← ","Agentic Eng Atlas"]}],["$","div",null,{"className":"prose prose-zinc dark:prose-invert max-w-none","children":[["$","h1","h1-0",{"children":["Most of a learned router's gain over plain RL comes from distilling onto ",["$","em","em-0",{"children":"insights"}]," mined from past rollouts, not from distillation itself"]}],"\n",["$","p","p-0",{"children":["$3",["$","code","code-0",{"children":"<analysis>"}]," and ",["$","code","code-1",{"children":"<plan>"}],"$4"]}],"\n",["$","p","p-1",{"children":["Extends this map's routing evidence with an ablation this map's other routing results generally haven't\nisolated this cleanly: how much of a routing improvement is reward-shaping (cost-aware RL) versus\nstructured experience delivered through supervision (the insight-guided piece), rather than reporting only\nan aggregate win over an unspecified mix of mechanisms. Interaction edge: ",["$","$L2","a-0",{"href":"/agentic/themes/loop-engineering","children":"loop-engineering"}]," — the\ncollaboration-topology menu being routed over (IO, CoT, Reflection, Chain, FullConnected, Debate) is this\nmap's routing decision applied to that map's own coordination-topology question: which topology to use is\nlearned jointly with model and budget rather than fixed per task type. Interaction edge:\n","$L5"," — the insight-expert's distill-from-rollouts-then-supervise-on-it loop is\nstructurally the same self-improvement pattern that map tracks for harness configuration, here applied to a\nrouting policy instead of a harness."]}],"\n","$L6"]}]]}],null,"$L7"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"autoresearch"}
+5:["$","$L2","a-1",{"href":"/agentic/themes/harness-self-evolution","children":"harness-self-evolution"}]
+6:["$","p","p-2",{"children":["$","strong","strong-0",{"children":"[T1, strong: 19 in-domain datasets across 5 task domains plus 2 out-of-domain benchmarks, full ablation\nisolating each added mechanism's contribution, code and model weights released; authors from Beijing\nUniversity of Posts and Telecommunications, Fudan University, and Nanyang Technological University; graded\nfrom the verbatim arXiv HTML (method, main results table, and ablation table read directly) — single\narXiv preprint with no independent replication and no peer-reviewed venue; the paper does not explicitly\nname which of two tied baselines (both averaging 61.46% in-domain) its headline 7.23-point gap is computed\nagainst, and a small number of per-variant base-model mappings came from a secondary summary rather than\nverbatim primary text]"}]}]
+7:["$","$L8",null,{"children":["$","$9",null,{"name":"Next.MetadataOutlet","children":"$@a"}]}]
+a:null

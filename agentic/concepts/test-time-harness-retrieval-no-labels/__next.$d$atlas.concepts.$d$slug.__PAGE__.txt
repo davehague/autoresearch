@@ -1,0 +1,22 @@
+1:"$Sreact.fragment"
+2:I[22016,["/autoresearch/_next/static/chunks/0r.gvun96ahh1.js","/autoresearch/_next/static/chunks/0d3shmwh5_nmn.js","/autoresearch/_next/static/chunks/0oydr_fhff.qn.js"],""]
+5:I[97367,["/autoresearch/_next/static/chunks/0r.gvun96ahh1.js","/autoresearch/_next/static/chunks/0d3shmwh5_nmn.js","/autoresearch/_next/static/chunks/0oydr_fhff.qn.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+3:T62f,Most harness-improvement work treats the harness as a single artifact tuned once (a prompt rewritten, a
+tool surface pruned, a workflow redesigned) and then shipped unchanged to every case it runs on.
+MemoHarness instead splits the harness into six separately adjustable control dimensions — context
+assembly, tool interaction, generation control, orchestration, memory management, output processing — and
+builds a two-layer experience bank during a training-time search phase: a per-case layer recording each
+search iteration's configuration, trajectory, reward, cost, and a structured diagnosis (did it succeed,
+which of the six dimensions was the primary failure point, what's the natural-language analysis), and a
+global layer that periodically distills recurring cross-case patterns out of failure clusters. At test
+time, for a new unlabeled case, the controller retrieves the most similar successful and failed prior
+cases by instruction-embedding cosine similarity, folds in the relevant global patterns, and emits a
+harness configuration tailored to that case — no gradient update, no new search round, and critically, no
+feedback signal from the case itself, since the case is unlabeled. The gains are not symmetric across
+benchmarks or models: Terminal-Bench moves the furthest in absolute terms (+0.084 over the best fixed
+baseline), cross-model transfer is positive everywhere tested but ranges six-fold in magnitude (+0.038 to
++0.233), and cross-dataset transfer is "positive but selective" by the authors' own description — some
+suite/bank pairings barely move.0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"space-y-6","children":[["$","$L2",null,{"href":"/agentic","className":"text-xs text-muted-foreground hover:text-foreground","children":["← ","Agentic Eng Atlas"]}],["$","div",null,{"className":"prose prose-zinc dark:prose-invert max-w-none","children":[["$","h1","h1-0",{"children":"A harness doesn't have to be one fixed global configuration — it can be retrieved and assembled per case from past experience, at test time, with nothing but similarity search"}],"\n",["$","p","p-0",{"children":"$3"}],"\n",["$","p","p-1",{"children":["This is a direct, concrete instance of harness self-evolution's central question — can a harness improve\nitself rather than being hand-redesigned — answered specifically for the test-time-adaptation case rather\nthan the harness-search-and-ship case this map's other evidence more often covers: the search happens once\noffline, but the deployed artifact is not a single fixed harness, it's a retrieval-conditioned function\nfrom case to harness. The six-dimension decomposition is also independently useful as a structural\nschema, worth reading alongside ",["$","$L2","a-0",{"href":"/agentic/themes/agent-harness-architecture","children":"agent-harness-architecture"}],"'s existing competing decompositions\n(seven-canonical-subsystem, seven-layer ETCSOVG) as a fourth candidate carving of what a harness is made\nof — this one arrived at by asking which dimensions are useful to ",["$","em","em-0",{"children":"search over"}],", rather than which are\nuseful to ",["$","em","em-1",{"children":"audit"}],"."]}],"\n",["$","p","p-2",{"children":["$","strong","strong-0",{"children":"[T1, strong: evaluated on 3 benchmarks against 4 released/benchmark-provided fixed-harness baselines,\ncross-model transfer tested on 7 base models, cross-dataset transfer tested across all 3 benchmark pairs,\ncode released; Notre Dame/LMU Munich/USC authors; the authors themselves defer broader\nstatistical-robustness and per-component-attribution claims to future work and do not separately ablate\nevery component of a transferred harness, so treat the reported numbers as a first demonstration of the\nmechanism rather than a fully attributed, confidence-interval-backed result]"}]}]]}]]}],null,"$L4"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"autoresearch"}
+4:["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]
+7:null
