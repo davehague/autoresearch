@@ -1,0 +1,4 @@
+:HL["/autoresearch/_next/static/chunks/0p3d_v9bw~azm.css","style"]
+:HL["/autoresearch/_next/static/media/797e433ab948586e-s.p.08e28id.o-okb.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/autoresearch/_next/static/media/caa3a2e1cccd8315-s.p.09~u27dqhyhd6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"atlas","param":{"type":"d","key":"small-models","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"concepts","param":null,"prefetchHints":0,"slots":{"children":{"name":"slug","param":{"type":"d","key":"valen-decision-15-27b-leads-five-27b-class-peers-on-eight-of-nine-shared-tracks-with-brier-score-32-to-41-percent-lower-and-4b-routes-76-1-percent-of-banking77-at-1-85-percent-error","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}}}},"staleTime":300,"buildId":"autoresearch"}
